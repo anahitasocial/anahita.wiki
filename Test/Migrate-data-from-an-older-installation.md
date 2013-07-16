@@ -13,3 +13,7 @@ This should prompt you to enter your database information.
 After the installation, you need to install all the apps that you already had on your existing installation.
 
 `php anahita package:install {app1} {app2} ... {appn}`
+
+Then you need to run the migration on your existing data.
+
+`php anahita db:migrate:up`
