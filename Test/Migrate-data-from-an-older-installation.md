@@ -17,3 +17,5 @@ After the installation, you need to install all the apps that you already had on
 Then you need to run the migration on your existing data.
 
 `php anahita db:migrate:up`
+
+Your site should be ready. Just point your webserver to 'www' folder in the root of your project. This is the public folder. (example: http://yourdomain/myproject/www).
