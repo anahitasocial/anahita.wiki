@@ -5,24 +5,30 @@ When in an anahita directory, you can type `php anahita` to see a list of availa
 
 ## Options:
 **--help** or **-h** 
+
 Display this help message.
 
 **--quiet** or **-q** 
+
 Do not output any message.
 
 **--verbose** or **-v** 
+
 Increase verbosity of messages.
 
 --version** or **-V 
+
 Display this application version.
 
 **--ansi**              
+
 Force ANSI output.
 
 **--no-ansi**
 Disable ANSI output.
 
 **--no-interaction** or **-n** 
+
 Do not ask any interactive question.
 
 
