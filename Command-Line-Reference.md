@@ -46,6 +46,41 @@ Displays help for a command
 
 Lists commands
 
+## db
+
+**db:dump**
+
+Dump data to a sql file
+
+**db:load**
+
+Load data from a sql file into the database
+
+**db:load:live**
+
+Load live data
+
+**db:migrate:list**
+
+list available migrations
+
+**db:migrate:new**
+
+Generate a migration for a component
+
+**db:migrate:rollback**
+
+Rollback the database migration for a component
+
+**db:migrate:up**
+
+Run the database migration for a component
+
+**db:schema:dump**
+
+Dumps the schema for a component into its schema.sql file
+
+
 Here are some important commands :
 
 ### site:init
