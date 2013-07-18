@@ -46,7 +46,7 @@ Displays help for a command
 
 Lists commands
 
-## db
+### db
 
 **db:dump**
 
@@ -79,6 +79,25 @@ Run the database migration for a component
 **db:schema:dump**
 
 Dumps the schema for a component into its schema.sql file
+
+### git
+
+**git:checkout**
+
+Creates a new branch for git
+
+**git:delete**
+
+Pushes a branch to remote
+
+**git:pull**
+
+Pull a branch to remote
+
+**git:push**
+
+Pushes a branch to remote
+
 
 
 Here are some important commands :
