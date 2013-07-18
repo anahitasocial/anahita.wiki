@@ -25,12 +25,26 @@ Display this application version.
 Force ANSI output.
 
 **--no-ansi**
+
 Disable ANSI output.
 
 **--no-interaction** or **-n** 
 
 Do not ask any interactive question.
 
+## Available commands:
+
+**compressjs**     
+
+Compresses the javascript files
+       
+**help**
+
+Displays help for a command
+
+**list**
+
+Lists commands
 
 Here are some important commands :
 
