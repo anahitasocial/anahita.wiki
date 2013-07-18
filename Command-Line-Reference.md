@@ -98,7 +98,19 @@ Pull a branch to remote
 
 Pushes a branch to remote
 
+### package
 
+**package:install**
+
+Install a package into the site
+
+**package:list**
+
+List of packages
+
+**package:uninstall**     
+
+Uninstalls a package
 
 Here are some important commands :
 
