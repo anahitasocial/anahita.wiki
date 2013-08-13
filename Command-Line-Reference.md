@@ -56,10 +56,6 @@ Dump data to a sql file
 
 Load data from a sql file into the database
 
-**db:load:live**
-
-Load live data
-
 **db:migrate:list**
 
 list available migrations
@@ -80,24 +76,6 @@ Run the database migration for a component
 
 Dumps the schema for a component into its schema.sql file
 
-### git
-
-**git:checkout**
-
-Creates a new branch for git
-
-**git:delete**
-
-Pushes a branch to remote
-
-**git:pull**
-
-Pull a branch to remote
-
-**git:push**
-
-Pushes a branch to remote
-
 ### package
 
 **package:install**
@@ -112,20 +90,6 @@ List of packages
 
 Uninstalls a package
 
-### server
-
-**server:delete**
-
-Deletes a server
-
-**server:init**
-
-Initializes a server
-
-**server:update**
-
-Updates a server
-
 ### site
 
 **site:configuration**
@@ -135,7 +99,3 @@ Provides the ability to set some of the site configuration through command line
 **site:init**
 
 Initializes the site by linking necessary files, setting up the database and creating an admin user
-
-**site:symlink**
-
-Symlinks the site
