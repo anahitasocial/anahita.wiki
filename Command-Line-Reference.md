@@ -33,10 +33,6 @@ Disable ANSI output.
 Do not ask any interactive question.
 
 ## Available commands:
-
-**compressjs**     
-
-Compresses the javascript files
        
 **help**
 
