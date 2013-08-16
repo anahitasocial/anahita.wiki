@@ -17,7 +17,7 @@ To download the package you can either
 
 1 - Use composer create project ( recommended) 
 
-    composer create-project anahita/project myproject
+    composer create-project anahita/project myproject dev-master
 
 2 - Download the zip [package](https://github.com/anahitasocial/anahita-standard/archive/master.zip) or to 
 
