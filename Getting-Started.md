@@ -21,12 +21,6 @@ Then change the directory to myproject
 
     cd myproject
 
-Unless you have used the composer create project command you need to install the dependencies first. To do that type
-
-     php composer.phar install
-
-This will take few minutes as it try to download all the dependencies.
-
 Once finished, have a look around in the vendor directories and you should be able to spot the anahita folder along with other packages. The anahita folder contains all the code required for running Anahita. If you look into the src folder in anahita/anahita. You'll see two folders anahita and packages. anahita folder contains the core package files that's required to run a minimum installation of Anahita. packages folder contains all the extra components that can be installed on Anahita.
 
 Next we need to install and configure Anahita before we can use it.
