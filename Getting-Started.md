@@ -13,18 +13,10 @@ http://getcomposer.org/ or just run the following command:
 
 Once you have the composer installed, you need to download the anahita standard package and place it in a folder that's accessible by a webserver
 
-To download the package you can either 
-
-1 - Use composer create project ( recommended) 
-
-    composer create-project anahita/project myproject dev-master
-
-2 - Download the zip [package](https://github.com/anahitasocial/anahita-standard/archive/master.zip) or to 
-
-3 - Clone it using git.
+To download the Anahita package clone it from the GitHub repository:
 
     git clone https://github.com/anahitasocial/anahita-standard.git myproject
-    
+   
 Then change the directory to myproject
 
     cd myproject
