@@ -47,7 +47,7 @@ Now in order to install an app, for example the Photos app, type the following c
 
     php anahita package:install photos
 
-You can even provide a list of apps and components in one line. For example to install the Groups, Topics, and Connect apps user the following command:
+You can even provide a list of apps and components in one line. For example to install the Groups, Topics, and Connect apps use the following command:
 
     php anahita package:install groups topics connect
 
