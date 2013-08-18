@@ -1,3 +1,5 @@
+**Please Note:** This page is a little out dated while it still contains some useful information for more advanced user. We need to extract these useful information and publish them as a new well organized page.
+
 Anahita Standard Project is the preferred way for getting started to develop new applications on the Anahita Platform.
 
 The standard project gives you a skeleton in addition to command line tool for managing your Anahita installation.
