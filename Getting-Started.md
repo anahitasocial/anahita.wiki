@@ -15,7 +15,7 @@ Now that you have installed the composer, you can use it to create an Anahita pr
 
     composer create-project anahita/project myproject dev-master
    
-Then change the directory to myproject
+Then go to the myproject directory:
 
     cd myproject
 
