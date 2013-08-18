@@ -11,7 +11,7 @@ Make sure that your server meets the system requirements:
 7. Composer package management. You can download it following the instructions on
 http://getcomposer.org/ or just run the following command:
 
-    curl -s http://getcomposer.org/installer | php
+`curl -s http://getcomposer.org/installer | php`
 
 ## Installing Anahita
 
