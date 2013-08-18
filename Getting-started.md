@@ -19,6 +19,8 @@ Use the following Composer command to create an Anahita project called _myprojec
 
     composer create-project anahita/project myproject dev-master
 
+**Note:** system asks you "Do you want to remove the existing VCS (.git, .svn..) history?" so just enter Y and press enter.
+
 Now go to the _myproject_ directory:
 
     cd myproject
