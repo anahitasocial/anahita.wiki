@@ -15,6 +15,8 @@ Now that you have installed the composer, you can use it to create an Anahita pr
 
     composer create-project anahita/project myproject dev-master
    
+**Note:** composer asks you "Do you want to remove the existing VCS (.git, .svn..) history?" Just enter "Y" and press enter.
+
 Then go to the myproject directory:
 
     cd myproject
