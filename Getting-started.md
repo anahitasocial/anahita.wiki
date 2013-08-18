@@ -19,7 +19,7 @@ Use the following Composer command to create an Anahita project called _myprojec
 
     composer create-project anahita/project myproject dev-master
 
-**Note:** system asks you "Do you want to remove the existing VCS (.git, .svn..) history?" so just answer Y and press enter.
+**Please note:** system asks you "Do you want to remove the existing VCS (.git, .svn..) history?" so just answer Y and press enter.
 
 Now go to the _myproject_ directory:
 
@@ -29,7 +29,7 @@ If you type _php anahita_ you get a list of all commands available to manage you
 
     php anahita site:init
 
-After the command is executed you can go to the _http://localhost/myproject/www_ folder to access your Anahita installation. The first account that is created on this installation will be the _Super Admin_ account. Go to the _http://localhost/myproject/www/people/signup_ and create an account.
+After the command is executed you can go to the _http://localhost/myproject/www_ folder to access your Anahita installation. The first account that is created on this installation will be the _Super Administrator_ account. Go to the _http://localhost/myproject/www/people/signup_ and create an account.
 
 **Congratulations!** You have just installed your Anahita installation successfully.
 
@@ -39,7 +39,7 @@ After the command is executed you can go to the _http://localhost/myproject/www_
 
 ## Installing Anahita apps and components
 
-Now it is time to extend your Anahita installation with some apps and components. Anahita already comes with some really useful apps and extensions. To get a list of them simply type the following command:
+Now it is time to extend your Anahita installation with some apps and components. Anahita already comes with some really useful ones. To get a list of them simply type the following command:
 
     php anahita package:list
 
