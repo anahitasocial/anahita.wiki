@@ -15,4 +15,19 @@ http://getcomposer.org/ or just run the following command:
 
 ## Installing Anahita
 
+Use the following Composer command to create an Anahita project called _myproject_. This command automatically downloads all the required files from the [Anahita GitHub repository](https://github.com/anahitasocial):
+
+    composer create-project anahita/project myproject dev-master
+
+Now go to the _myproject_ directory:
+
+    cd myproject
+
+If you type _php anahita_ you get a list of all commands available to manage your Anahita installation. In order to initialize your Anahita installation run the following command and provide your database information when it is asked from you:
+
+    php anahita site:init
+
+After the command is executed you can go to the _http://localhost/myproject/www_ folder to access your Anahita installation. The first account that is created on this installation will be the Super Admin account. Go to the _http://localhost/myproject/www/people/signup_ and create an account.
+
+**Congratulations!** You have just installed your Anahita installation successfully.
 
