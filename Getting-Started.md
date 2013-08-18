@@ -11,9 +11,9 @@ http://getcomposer.org/ or just run the following command:
 
     curl -s http://getcomposer.org/installer | php
 
-Now to download Anahita you can just clone it from the GitHub repository:
+Now that you have installed the composer, you can use it to create an Anahita project:
 
-    git clone https://github.com/anahitasocial/anahita-standard.git myproject
+    composer create-project anahita/project myproject dev-master
    
 Then change the directory to myproject
 
