@@ -16,7 +16,7 @@ http://getcomposer.org/ or just run the following command:
 
 Use the following Composer command to create an Anahita project called _myproject_. This command automatically downloads all the required files from the [Anahita GitHub repository](https://github.com/anahitasocial):
 
-    composer create-project anahita/project myproject dev-master
+    composer create-project anahita/project myproject
 
 **Please note:** system asks you "Do you want to remove the existing VCS (.git, .svn..) history?" so just answer Y and press enter.
 
