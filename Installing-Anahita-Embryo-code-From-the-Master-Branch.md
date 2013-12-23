@@ -6,7 +6,7 @@ You need to have a LAMP server with _Git_ and _Composer_ installed on them. The 
 
 Now clone Anahita repository from the master branch:
 
-`git@github.com:anahitasocial/anahita.git yourproject`
+`git clone git@github.com:anahitasocial/anahita.git yourproject`
 
 Now change directory
 
