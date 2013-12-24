@@ -41,3 +41,7 @@ To install the apps groups topics photos pages todos:
 Your installation is ready. To get updates you can just do:
 
 `git pull`
+
+and just to be sure that the database updates are applied do:
+
+`php anahita db:migrate:up`
