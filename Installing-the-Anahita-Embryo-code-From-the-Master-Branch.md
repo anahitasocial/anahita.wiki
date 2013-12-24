@@ -38,4 +38,6 @@ To install the apps groups topics photos pages todos:
 
 `php anahita package:install groups topics photos pages todos`
 
-Your installation is ready. 
+Your installation is ready. To get updates you can just do:
+
+`git pull`
