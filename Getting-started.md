@@ -34,7 +34,7 @@ After the command is executed you can go to the _http://localhost/myproject/www_
 
 **Hint:** you need to custom configure your server to recognize the _http://localhost/myproject/www_ as the home directory of your website. 
 
-**Hint:** Since you are the _Super Admin_ you can also access the administration back-end via  _http://localhost/myproject/www/administration_
+**Hint:** Since you are the _Super Admin_ you can also access the administration back-end via  _http://localhost/myproject/www/administrator_
 
 ## Installing Anahita apps and components
 
