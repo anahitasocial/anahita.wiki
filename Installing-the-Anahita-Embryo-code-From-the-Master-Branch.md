@@ -28,7 +28,7 @@ now you need to initiate your Anahita installation. Follow the instructions afte
 
 `php anahita site:init`
 
-Now you need to create a new account on your Anahita installation. Point your browser to _~/Sites/Anahitaa/www/people/session_ and create a new account. The first account is the super admin.
+Now you need to create a new account on your Anahita installation. Point your browser to _~/Sites/Anahita/www/people/session_ and create a new account. The first account is the super admin.
 
 Now let’s install some apps. Using the following command you can get the list of available apps and components:
 
