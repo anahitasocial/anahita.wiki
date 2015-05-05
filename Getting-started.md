@@ -6,7 +6,7 @@ Make sure that your server meets the system requirements:
 2. MySql 5.0+
 3. php 5.3.3+ with APC
 4. If you have Zend Optimizer on your server **disable it**!
-5. If you have the suhosin patch installed on your server you might get an error. [Here is how you can fix it](https://www.assembla.com/spaces/nooku-framework/wiki/Known_Issues).
+5. If you have the suhosin patch installed on your server you might get an error. Add this line to your php.ini file to fix it: `suhosin.executor.include.whitelist = tmpl://, file://`
 6. Composer package management. You can download it following the instructions on
 http://getcomposer.org/ or just run the following command:
 
